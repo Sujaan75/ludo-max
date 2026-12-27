@@ -1,2 +1,2 @@
-export const URL_='https://YOUR-PROJECT.supabase.co';
-export const KEY='YOUR-ANON-PUBLIC-KEY';
+export const URL_ = 'https://hftdygcvxrxtyvtysacz.supabase.co';
+export const KEY = 'sb_publishable_qVc1j3CVE5NPZqt26lEp0Q_RzkJbvJY';
