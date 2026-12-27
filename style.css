@@ -1,0 +1,12 @@
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#141a33;color:#f2f3fa}
+body{margin:0 auto;max-width:1000px;padding:12px}[hidden]{display:none!important}
+header{display:flex;justify-content:space-between;font-size:1.2rem;letter-spacing:.02em}
+#home{display:grid;gap:10px;max-width:340px;margin:8vh auto}
+input,button{font:inherit;padding:10px;border-radius:8px;border:1px solid #46508a;background:#222a50;color:inherit;min-width:0}
+button{cursor:pointer}button:disabled{opacity:.4}
+main{display:grid;gap:16px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+@media(max-width:720px){main{grid-template-columns:minmax(0,1fr)}}
+svg{width:100%;max-height:75vh;border-radius:14px}.can{cursor:pointer;stroke:#000;stroke-width:.14;stroke-dasharray:.2 .12}
+.bar,#quick{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}#roll{flex:1;font-size:1.3rem;background:#f2f3fa;color:#141a33}
+aside{display:flex;flex-direction:column}#log{height:45vh;overflow:auto;overflow-wrap:anywhere}#log small{opacity:.6}#log img{display:block;max-width:150px}
+#gifs img{width:31%;margin:1%;cursor:pointer}#chat{display:flex;gap:6px}#text{flex:1}#err{color:#ff9b9b}

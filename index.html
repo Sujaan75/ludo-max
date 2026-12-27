@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ludo Room</title><link rel="stylesheet" href="style.css">
+<header><b>Ludo Room</b><span id="code"></span></header>
+<section id="home"><h1>Play Ludo with friends</h1><input id="name" maxlength="16" placeholder="Your name"><button id="create">Create room</button><input id="join" maxlength="6" placeholder="Room code"><button id="joinBtn">Join room</button></section>
+<main id="room" hidden>
+ <div><p id="status" aria-live="polite"></p><ul id="players"></ul><div id="board" hidden></div>
+  <div class="bar"><button id="ready">Ready</button><button id="start">Start game</button><button id="roll">Roll</button><button id="skip">Skip idle turn</button><button id="exit">Home</button></div></div>
+ <aside><div id="log"></div><div id="quick"></div><div id="gifs"></div>
+  <form id="chat"><input id="text" maxlength="200" placeholder="Message"><button type="button" id="gif">GIF</button><button>Send</button></form></aside>
+</main><p id="err" role="alert"></p><script type="module" src="app.js"></script>

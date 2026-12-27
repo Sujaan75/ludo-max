@@ -1,0 +1,12 @@
+import assert from 'node:assert';
+import {reset,roll,move} from './supabase/functions/game/rules.js';
+const g=()=>{const s={players:[{color:0},{color:2}]};reset(s);return s};
+let s=g();roll(s,3);assert.equal(s.turn,2);
+s=g();roll(s,6);move(s,0);assert.equal(s.tokens[0][0],0);assert.equal(s.turn,0);
+assert.throws(()=>move(s,0));
+s=g();s.tokens[0][0]=1;s.tokens[2][0]=29;roll(s,2);move(s,0);assert.equal(s.tokens[2][0],-1);assert.equal(s.turn,0);
+s=g();s.tokens[0][0]=5;s.tokens[2][0]=34;roll(s,3);move(s,0);assert.equal(s.tokens[2][0],34);
+s=g();s.tokens[0]=[56,56,56,54];roll(s,3);assert.equal(s.turn,2);
+s=g();s.tokens[0]=[56,56,56,54];roll(s,2);move(s,3);assert.equal(s.winner,0);
+s=g();s.sixes=2;roll(s,6);assert.equal(s.turn,2);
+console.log('All rule tests passed');
